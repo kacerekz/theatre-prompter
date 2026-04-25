@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theatre Prompter Pro</title>
+    <style>
+        :root {
+            --bg-color: #121212; --surface-color: #1e1e1e; --text-primary: #ffffff; 
+            --text-secondary: #a0a0a0; --accent: #bb86fc; --success: #03dac6; --error: #cf6679;
+        }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background-color: var(--bg-color); color: var(--text-primary); max-width: 650px; margin: 0 auto; padding: 2rem 1rem; line-height: 1.6; }
+        h2 { text-align: center; color: var(--accent); font-weight: 300; display: flex; justify-content: space-between; align-items: center; }
+        .card { background-color: var(--surface-color); padding: 1.5rem; border-radius: 12px; margin-bottom: 1rem; }
+        select, button { font-size: 1rem; padding: 0.8rem; margin: 0.5rem 0; width: 100%; box-sizing: border-box; background: #2c2c2c; color: white; border: 1px solid #444; border-radius: 6px; }
+        button { background-color: var(--accent); color: #000; font-weight: bold; cursor: pointer; border: none; }
+        button:hover { opacity: 0.8; }
+        button:disabled { background-color: #444; color: #888; }
+        .icon-btn { width: auto; padding: 0.5rem 1rem; background: transparent; border: 1px solid var(--accent); color: var(--accent); }
+        .hidden { display: none !important; }
+        
+        #play-section { text-align: center; }
+        #current-character { font-size: 1.5rem; text-transform: uppercase; margin-bottom: 0.5rem; }
+        #current-line { font-size: 1.2rem; min-height: 3rem; margin-bottom: 1rem; }
+        .fade-in { animation: fadeIn 0.4s ease-in; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+        
+        #status-box { margin-top: 1rem; padding: 1rem; background: #2a2a2a; border-radius: 8px; min-height: 80px; }
+        #live-preview { color: var(--text-secondary); font-style: italic; margin-top: 0.5rem; font-size: 0.95rem; }
+        .correct { color: var(--success); font-weight: bold; }
+        .incorrect { color: var(--error); font-weight: bold; }
+        
+        .nav-controls { display: flex; gap: 10px; margin-top: 1rem; }
+        .nav-controls button { background-color: #444; color: white; }
+        
+        .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); display: flex; justify-content: center; align-items: center; z-index: 1000; }
+        .modal-content { background: var(--surface-color); padding: 2rem; border-radius: 12px; width: 90%; max-width: 400px; }
+        .checkbox-container { display: flex; align-items: center; gap: 0.8rem; margin: 1rem 0; }
+        .checkbox-container input { transform: scale(1.3); }
+        
+        .waveform { display: flex; justify-content: center; gap: 4px; height: 40px; align-items: center; margin: 1rem 0; opacity: 0; }
+        .waveform.active { opacity: 1; }
+        .bar { width: 6px; background-color: var(--accent); border-radius: 3px; height: 10px; animation: wave 1s ease-in-out infinite; }
+        .bar:nth-child(2) { animation-delay: 0.1s; } .bar:nth-child(3) { animation-delay: 0.2s; }
+        .bar:nth-child(4) { animation-delay: 0.3s; } .bar:nth-child(5) { animation-delay: 0.4s; }
+        @keyframes wave { 0%, 100% { height: 10px; } 50% { height: 35px; } }
+    </style>
+</head>
+<body>
+
+    <h2>
+        Theatre Prompter
+        <button id="settings-btn" class="icon-btn">⚙️</button>
+    </h2>
+
+    <div id="settings-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h3>Nastavení</h3>
+            <div class="checkbox-container">
+                <input type="checkbox" id="skip-narrator-checkbox" checked>
+                <label for="skip-narrator-checkbox">Přeskočit scénické poznámky</label>
+            </div>
+            <button id="close-settings-btn">Zavřít</button>
+        </div>
+    </div>
+
+    <div id="setup-section" class="card">
+        <p id="loading-text">Načítání scénáře...</p>
+        
+        <label>Vaše postava:</label>
+        <select id="character-select" disabled></select>
+        
+        <label>Režim:</label>
+        <select id="mode-select">
+            <option value="practice">Trénink (Zpaměti + Hodnocení)</option>
+            <option value="learning">Učení (Čtení z obrazovky + Bez hodnocení)</option>
+        </select>
+
+        <label>Skočit na scénu:</label>
+        <select id="scene-select" disabled>
+            <option value="0">Začátek scénáře</option>
+        </select>
+        
+        <button id="start-btn" disabled>Spustit</button>
+    </div>
+
+    <div id="play-section" class="card hidden">
+        <h3 id="current-character"></h3>
+        <div class="waveform" id="waveform"><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div><div class="bar"></div></div>
+        <p id="current-line" class="fade-in"></p>
+        
+        <div id="status-box">
+            <div id="status-text">Připravte se...</div>
+            <div id="live-preview"></div>
+        </div>
+        
+        <button id="next-btn" class="hidden">Zkusit znovu / Pokračovat</button>
+        
+        <div class="nav-controls">
+            <button id="nav-back">⏪ Zpět o řádek</button>
+            <button id="nav-menu">🏠 Zpět do menu</button>
+            <button id="nav-forward">Vpřed ⏩</button>
+        </div>
+    </div>
+
+    <script>
+        let scriptData = [];
+        let myCharacter = "";
+        let currentIndex = 0;
+        let isRewindCue = false; // Flag to check if we only need to read the last sentence
+        let characterColors = {};
+        const colors = ['#bb86fc', '#03dac6', '#ffb74d', '#4fc3f7', '#f06292', '#81c784'];
+
+        const charSelect = document.getElementById('character-select');
+        const sceneSelect = document.getElementById('scene-select');
+        const modeSelect = document.getElementById('mode-select');
+        const skipNarratorCheckbox = document.getElementById('skip-narrator-checkbox');
+        const startBtn = document.getElementById('start-btn');
+        const setupSection = document.getElementById('setup-section');
+        const playSection = document.getElementById('play-section');
+        const currentCharacterEl = document.getElementById('current-character');
+        const currentLineEl = document.getElementById('current-line');
+        const statusText = document.getElementById('status-text');
+        const livePreview = document.getElementById('live-preview');
+        const nextBtn = document.getElementById('next-btn');
+        const waveform = document.getElementById('waveform');
+
+        document.getElementById('settings-btn').addEventListener('click', () => document.getElementById('settings-modal').classList.remove('hidden'));
+        document.getElementById('close-settings-btn').addEventListener('click', () => document.getElementById('settings-modal').classList.add('hidden'));
+
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+        const recognizer = new SpeechRecognition();
+        recognizer.lang = 'cs-CZ';
+        recognizer.interimResults = true;
+
+        fetch('scenar_data.json')
+            .then(res => res.json())
+            .then(data => {
+                scriptData = data;
+                document.getElementById('loading-text').innerText = "Scénář připraven.";
+                
+                // Populate Characters
+                const chars = [...new Set(scriptData.map(item => item.character))];
+                charSelect.innerHTML = chars.map(c => `<option value="${c}">${c}</option>`).join('');
+                chars.forEach((char, i) => characterColors[char] = char === "Vypravěč" ? '#888888' : colors[i % colors.length]);
+                
+                // Detect Scenes automatically
+                scriptData.forEach((item, index) => {
+                    if (item.character === "Vypravěč" && /SCÉNA/i.test(item.replica)) {
+                        sceneSelect.innerHTML += `<option value="${index}">${item.replica}</option>`;
+                    }
+                });
+
+                charSelect.disabled = false;
+                sceneSelect.disabled = false;
+                startBtn.disabled = false;
+            })
+            .catch(err => document.getElementById('loading-text').innerText = "Chyba načítání dat.");
+
+        function levenshtein(a, b) {
+            const matrix = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0));
+            for (let i = 0; i <= a.length; i++) matrix[i][0] = i;
+            for (let j = 0; j <= b.length; j++) matrix[0][j] = j;
+            for (let i = 1; i <= a.length; i++) {
+                for (let j = 1; j <= b.length; j++) {
+                    const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+                    matrix[i][j] = Math.min(matrix[i - 1][j] + 1, matrix[i][j - 1] + 1, matrix[i - 1][j - 1] + cost);
+                }
+            }
+            return matrix[a.length][b.length];
+        }
+
+        // Extracts only the final sentence for smart rewinding
+        function getSmartCue(text) {
+            const sentences = text.match(/[^.!?]+[.!?]+/g) || [text];
+            let last = sentences[sentences.length - 1].trim();
+            if (last.split(' ').length < 3 && sentences.length > 1) {
+                last = sentences[sentences.length - 2].trim() + " " + last;
+            }
+            return last;
+        }
+
+        startBtn.addEventListener('click', () => {
+            myCharacter = charSelect.value;
+            currentIndex = parseInt(sceneSelect.value);
+            isRewindCue = false;
+            setupSection.classList.add('hidden');
+            playSection.classList.remove('hidden');
+            processLine();
+        });
+
+        document.getElementById('nav-menu').addEventListener('click', () => {
+            recognizer.stop();
+            playSection.classList.add('hidden');
+            setupSection.classList.remove('hidden');
+        });
+
+        document.getElementById('nav-back').addEventListener('click', () => {
+            recognizer.stop();
+            currentIndex = Math.max(0, currentIndex - 1);
+            isRewindCue = false;
+            processLine();
+        });
+
+        document.getElementById('nav-forward').addEventListener('click', () => {
+            recognizer.stop();
+            currentIndex++;
+            isRewindCue = false;
+            processLine();
+        });
+
+        function processLine() {
+            livePreview.innerText = "";
+            nextBtn.classList.add('hidden');
+            currentLineEl.classList.remove('fade-in');
+            void currentLineEl.offsetWidth; 
+            currentLineEl.classList.add('fade-in');
+
+            if (currentIndex >= scriptData.length) {
+                currentCharacterEl.innerText = "Konec";
+                currentLineEl.innerText = "";
+                statusText.innerText = "Konec vybraného úseku.";
+                waveform.classList.remove('active');
+                return;
+            }
+
+            const currentItem = scriptData[currentIndex];
+
+            if (currentItem.character === "Vypravěč" && skipNarratorCheckbox.checked) {
+                currentIndex++;
+                processLine();
+                return;
+            }
+
+            currentCharacterEl.innerText = currentItem.character;
+            currentCharacterEl.style.color = characterColors[currentItem.character];
+            
+            if (currentItem.character === myCharacter) {
+                const isLearning = modeSelect.value === 'learning';
+                currentLineEl.innerText = isLearning ? currentItem.replica : "[Vaše replika]";
+                statusText.innerText = "Poslouchám...";
+                waveform.classList.add('active');
+                
+                // 500ms delay to prevent the microphone rapid-restart crash
+                setTimeout(() => listenForLine(currentItem.replica, isLearning), 500);
+            } else {
+                let textToRead = currentItem.replica;
+                currentLineEl.innerText = textToRead;
+                statusText.innerText = "Přehrávám repliku...";
+                waveform.classList.add('active');
+
+                // If we are rewinding, only read the last sentence via fallback TTS
+                if (isRewindCue) {
+                    isRewindCue = false;
+                    textToRead = getSmartCue(textToRead);
+                    fallbackTTS(textToRead, () => {
+                        waveform.classList.remove('active');
+                        currentIndex++;
+                        processLine();
+                    });
+                } else {
+                    playLocalAudio(currentIndex, textToRead, () => {
+                        waveform.classList.remove('active');
+                        currentIndex++;
+                        processLine();
+                    });
+                }
+            }
+        }
+
+        function fallbackTTS(text, onComplete) {
+            const utterance = new SpeechSynthesisUtterance(", " + text);
+            utterance.lang = 'cs-CZ';
+            utterance.onend = onComplete;
+            utterance.onerror = onComplete;
+            window.speechSynthesis.speak(utterance);
+        }
+
+        function playLocalAudio(index, text, onComplete) {
+            const audio = new Audio(`audio_ready/audio_${index}.wav`);
+            let fallbackTriggered = false;
+
+            const triggerFallback = () => {
+                if (fallbackTriggered) return;
+                fallbackTriggered = true;
+                fallbackTTS(text, onComplete);
+            };
+
+            audio.onended = () => { if (!fallbackTriggered) onComplete(); };
+            audio.onerror = triggerFallback;
+            audio.play().catch(triggerFallback);
+        }
+
+        function listenForLine(expectedText, isLearning) {
+            let finalTranscript = '';
+            try { recognizer.start(); } catch(e) {}
+
+            recognizer.onresult = (event) => {
+                let interimTranscript = '';
+                for (let i = event.resultIndex; i < event.results.length; ++i) {
+                    if (event.results[i].isFinal) finalTranscript += event.results[i][0].transcript;
+                    else interimTranscript += event.results[i][0].transcript;
+                }
+                
+                livePreview.innerText = finalTranscript + interimTranscript;
+
+                if (finalTranscript !== '') {
+                    waveform.classList.remove('active');
+                    
+                    if (isLearning) {
+                        // Learning mode: auto-pass
+                        statusText.innerHTML = `<span class="correct">Pokračujeme...</span>`;
+                        setTimeout(() => { currentIndex++; processLine(); }, 1000);
+                        return;
+                    }
+
+                    const cleanExpected = expectedText.replace(/[.,!?()[\]]/g, '').toLowerCase().trim();
+                    const cleanSpoken = finalTranscript.replace(/[.,!?()[\]]/g, '').toLowerCase().trim();
+                    
+                    const distance = levenshtein(cleanExpected, cleanSpoken);
+                    const maxLength = Math.max(cleanExpected.length, cleanSpoken.length);
+                    const similarity = ((maxLength - distance) / maxLength) * 100;
+
+                    if (similarity > 75) {
+                        statusText.innerHTML = `<span class="correct">Skvělé!</span>`;
+                        setTimeout(() => { currentIndex++; processLine(); }, 1500);
+                    } else {
+                        statusText.innerHTML = `<span class="incorrect">Špatně.</span><br>Správně: ${expectedText}`;
+                        nextBtn.classList.remove('hidden');
+                    }
+                }
+            };
+
+            recognizer.onerror = () => {
+                waveform.classList.remove('active');
+                statusText.innerText = "Chyba mikrofonu nebo ticho.";
+                nextBtn.classList.remove('hidden');
+            };
+        }
+
+        nextBtn.addEventListener('click', () => {
+            nextBtn.classList.add('hidden');
+            // Roll back to the previous line
+            currentIndex = Math.max(0, currentIndex - 1);
+            while (currentIndex > 0 && scriptData[currentIndex].character === "Vypravěč" && skipNarratorCheckbox.checked) { 
+                currentIndex--; 
+            }
+            isRewindCue = true; // Tell the app to only read the last sentence
+            processLine();
+        });
+    </script>
+</body>
+</html>

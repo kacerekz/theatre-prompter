@@ -1,0 +1,1318 @@
+[
+    {
+        "character": "Vypravěč",
+        "replica": "1. SCÉNA"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "V bytě u Poissonových. Na pravé straně scény jsou vstupní dveře do bytu a botník. Na levé straně vzadu je kuchyně, vepředu je obývák s pohovkou."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson klečí na zemi v předsíni, v rukách má metr a kobercovku. Kobercovkou zrovna na zemi vyznačuje nejkratší cestu od dveří k botníku. Poté zkoumá úhel, pod kterým bude nejpraktičtější otevírat dveře tak, aby je člověk nemusel obcházet, ale aby na ně pohodlně dosáhnul od botníku. Ideální úhel pak na zemi také vyznačí kobercovkou."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "V zámku zacinkají klíče, odemykají se dveře. Poisson rychle nastaví nohu, aby se dveře zarazily v úhlu, který propočítal jako ideální pro vstup. Za dveřmi stojí Marta s těžkými nákupními taškami v rukou."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Marto, stůj! Můžeme rovnou provést první test mé optimalizace vstupní dráhy."
+    },
+    {
+        "character": "Marta",
+        "replica": "Karle, prosím tě, co to má zase znamenat? Pusť mě dovnitř!"
+    },
+    {
+        "character": "Poisson",
+        "replica": "(Vykoukne hlavou zpoza dveří.) Ale vždyť ano, Martičko. Podívej, jen jsem zde vyznačil, kudy vede nejkratší cesta od dveří k botníku. Všiml jsem si totiž, že při příchodu domů provádíš naprosto chaotický pohyb."
+    },
+    {
+        "character": "Marta",
+        "replica": "(Zaseknutá v pootevřených dveřích, v každé ruce těžkou tašku.) Karle? Co to zase... Pusť ty dveře, nemůžu projít s těma taškama!"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson vytáhne z kapsy hřeben a třikrát si učeše vlasy."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Ne počkej, určitě se tam vejdeš. Spočítal jsem, že tohle je nejideálnější úhel takový, abys dveřmi mohla projít a dosáhla na ně od botníku. Zkus to, protáhni se!"
+    },
+    {
+        "character": "Marta",
+        "replica": "(Protahuje se škvírou dovnitř, tašky jí drhnou o zárubně, funí.) Ty ses už úplně zbláznil. (Vzdychne si, přejde po vyznačené dráze k botníku, sundává si boty.) Jsem unavená, bolely mě nohy už v krámě. Kdybys mi místo tohohle třeba pomohl s těma taškama, co?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Hmm, ukaž... (Bere do rukou nákupní tašky.) A vyzkoušíš to?"
+    },
+    {
+        "character": "Marta",
+        "replica": "Co?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Zavřít ty dveře."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Marta se na něj upřeně podívá a pak dveřmi práskne. Poisson spokojeně kývne a odnáší tašky směrem ke kuchyni. Začne v taškách něco hledat. Marta si mezitím svléká klobouk a kabát."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Trvalo ti to dneska nějak dlouho. Podle mých propočtů jsem tě tu čekal už před dvanácti minutami."
+    },
+    {
+        "character": "Marta",
+        "replica": "Jó, já potkala Alici, co se mnou dřív dělala na radnici. A víš ty co? Alicin manžel Bob je teď taky čerstvě v důchodu, stejně jako ty."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Hmm."
+    },
+    {
+        "character": "Marta",
+        "replica": "Ale našel si koníček, chodí rybařit. (Říká to lehce provokativním, vyčítavým tónem.) Sedí u vody, baví se a nelepí jí po bytě čáry!"
+    },
+    {
+        "character": "Poisson",
+        "replica": "(Zasměje se pro sebe.) Prosím tě, rybaření je nejnudnější způsob, jak čekat na náhodný jev. Je to doslova plýtvání časem. Zato můj systém (kývne směrem ke dveřím), ti ten čas naopak ušetří."
+    },
+    {
+        "character": "Marta",
+        "replica": "Já jsem tím jenom chtěla říct, že by sis měl taky najít něco, co..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Toaletní papír neměli?"
+    },
+    {
+        "character": "Marta",
+        "replica": "Jo vidíš, na ten jsem úplně zapomněla."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Vždyť jsem ti vytvořil seznam!"
+    },
+    {
+        "character": "Marta",
+        "replica": "No jó, já vím. Já jsem si myslela, že si z něj všechno pamatuju..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Marto, ten seznam nebyl jen tak ledajaký. Byl vysoce optimalizovaný! Napsal jsem ho schválně v takovém pořadí, abych minimalizoval čas, který budeš muset strávit procházením mezi regály, ty jako obchodní cestující..."
+    },
+    {
+        "character": "Marta",
+        "replica": "Tak to je ale holt můj problém, že jsem si to udělala těžší..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Jenom tvůj ten problém rozhodně není. Ale těžkej, to zase je... (Pobaveně se směje.) Dokonce NP-těžkej. Nicméně, jestli máme vyjít s tím zbývajícím toaletním papírem aspoň do zítra, musíš svůj dvoučtverečkový systém na jedno utření omezit na jednočtverečkový a to nejpozději po třech návštěvách toalety."
+    },
+    {
+        "character": "Marta",
+        "replica": "Pusť mě k těm taškám, ať to můžu vyklidit. A můžeš zatím postavit vodu na čaj."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Marta začne vyklízet tašky s nákupem, Poisson dává vařit vodu a do hrnku připraví pytlík s čajem."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Počkej, nedávej tam ty jogurty takhle halabala! Když je nesrovnáš podle data spotřeby, vede to pak k prodloužení hledání správného jogurtu... Anebo k plýtvání, když pak některý z nich zbytečně projde. Marto, ty si pořád stěžuješ, jak málo máš času, a přitom ho vůbec neoptimalizuješ!"
+    },
+    {
+        "character": "Marta",
+        "replica": "Za to ty od té doby, co jsi v důchodů, máš času až moc... Počítáš i statistiku mlíka v ledničce a cukru ve spížce, ale že bys třeba někdy umyl nádobí, to ne. Tím bys mi toho času ušetřil mnohem víc."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Tak počkej, já ten nákup dovyklidím."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson vyklízí tašky, Marta si sedne na gauč."
+    },
+    {
+        "character": "Poisson",
+        "replica": "A pozor, milá drahá, statistika cukru je velmi vážná věc. Jakmile by nám došel, neměla bys svý dvě lžičky do ranního kafe."
+    },
+    {
+        "character": "Marta",
+        "replica": "A že se najednou tak staráš..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "(Mumlá si pod vousy.) Bez ranního kafe se totiž exponenciálně zvyšuje pravděpodobnost, že to s tebou bude ten den k nevydržení."
+    },
+    {
+        "character": "Marta",
+        "replica": "Cože říkáš?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Ale nic."
+    },
+    {
+        "character": "Marta",
+        "replica": "(Pokusí se o uvolněnou konverzaci.) (ZDE BUDE VYPRÁVĚT JINÝ PŘÍBĚH, TÝKAJÍCÍ SE KLÍČOVÝCH POSTAV!! TENHLE PŘÍBĚH JE POUZE ILUSTRAČNÍ!) Dneska to v práci bylo fakt na palici. Představ si, že kolegyně přinesla do kuchyňky krabici se čtrnácti koblihami a..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Moment. Se čtrnácti? Jsi si jistá?"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson donese Martě hrnek s čajem."
+    },
+    {
+        "character": "Marta",
+        "replica": "(Zmateně) Cože? No... jo, asi jo. Proč?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Protože čtrnáctka je v potravinářské logistice naprosto neintuitivní číslo. Balí se po dvanácti nebo čtyřiadvaceti. Pokud jich bylo čtrnáct, musely tam být dvě krabice, z nichž jedna byla velmi neúplná, nebo jich kolegyně cestou hodně snědla."
+    },
+    {
+        "character": "Marta",
+        "replica": "(Zhluboka se nadechne.) Karlíku... prosím tě. Je úplně jedno, kolik jich bylo. Důležité je, že šéf si vzal tu poslední s marmeládou, o které ona celou dobu mluvila, a ona se na něj tak podívala, že... (Vezme do rukou hrnek a jde se z něj napít.)"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Ne počkej, ještě nepij!"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Marta se lekne a čaj kvůli němu vylije."
+    },
+    {
+        "character": "Marta",
+        "replica": "(Rozčileně vystartuje) Karle, sakra! Co mě děsíš!? Málem jsem se opařila!"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Podle difuzní rovnice se částice čaje v tom objemu vody ještě nestačily rovnoměrně rozptýlit."
+    },
+    {
+        "character": "Marta",
+        "replica": "Je to jenom čaj, ty šílenče! Prostě se to vylouhuje!"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Ano, ale chuť toho čaje ještě není v optimu..."
+    },
+    {
+        "character": "Marta",
+        "replica": "Víš, jaká chuť v optimu je? Moje chuť tě tím hrnkem praštit. Milý zlatý, takhle to dál nejde. Vždyť já si s tebou už nemůžu ani normálně popovídat. Neděláš nic jiného, než že terorizuješ naši domácnost matematikou! Sakra, Karle, včera jsi mi měřil úhel, pod kterým krájím chleba! A dneska ráno jsi mi stopoval, jak dlouho si čistím zuby!"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson vytáhne z kapsy hřeben a třikrát si učeše vlasy."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Čtyři minuty a dvacet sekund. Horní pravý kvadrant byl zanedbán o celých 15 %. Statisticky vzato ti tam za tři roky vznikne kaz. Jen tě chráním před budoucími náklady na stomatologa."
+    },
+    {
+        "character": "Marta",
+        "replica": "To je ono. Pořád něco počítáš. Už jen čekám, kdy si třeba založíš tabulku, do které budeš zaznamenávat frekvenci mého chrápání nebo kdy náš milostný život začneš vyjadřovat funkcí..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "To je náhodou velmi zajímavý nápad! Před lety by se jistě jednalo o sinusoidu. Od nějaké doby tato funkce ale má čistě klesající charakter. A to s velmi strmou směrnicí."
+    },
+    {
+        "character": "Marta",
+        "replica": "To já ti povím naprosto přesně od jaké doby. Přesně od té, co jsi odešel z univerzity do důchodu! Od té chvíle se nudíš, a tak jen počítáš samé nesmysly, takže..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "(Podívá se na hodinky) Už můžeš."
+    },
+    {
+        "character": "Marta",
+        "replica": "Co?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Ten čaj. Už je v optimu."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Marta vzdychne a složí nešťastně ruce do dlaní."
+    },
+    {
+        "character": "Marta",
+        "replica": "Karle. To, že se pořád češeš a každý den se holíš, protože si myslíš, že jinak by se stalo něco strašně zlého... takového už jsem si tě brala. Ale takového, jak se chováš poslední měsíce, tě neznám. Musíš si najít nějaký zájem, nějaký koníček! Nějaký jiný než lepit páskou na podlahu nejkratší trasy a optimalizovat nákupní seznamy."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson vzdychne a sedne si vedle své ženy na pohovku. Chvíli mlčí a přemýšlí."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Když já asi nevím, co jiného bych měl dělat. Celý svůj život jsem dělal jenom matematiku."
+    },
+    {
+        "character": "Marta",
+        "replica": "Tak co třeba... čtení. Můžeš zkusit tu novou detektivku, o které teď všichni mluví..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Čtení beletrie? Marto, to je ten nejmíň efektivní způsob kódování dat, jaký lidstvo vymyslelo. Autor spotřebuje tři stránky na to, aby popsal barvu oblohy, přičemž by stačilo uvést vlnovou délku v nanometrech a index lomu částic v atmosféře."
+    },
+    {
+        "character": "Marta",
+        "replica": "Dobře, tak čtení ne. Tak co třeba křížovky? To je na logiku, ne, to ti půjde..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Křížovky? To není logika, to je sémantický chaos! Autor se mě ptá na 'ženské jméno na čtyři' a existuje minimálně sedmdesát variant. To není řešení problému, to je pokus omyl v omezeném poli čtverečků."
+    },
+    {
+        "character": "Marta",
+        "replica": "Tak já nevím... Tak co tě bavilo dělat jako malého? Čím jsi chtěl být ještě předtím, než ses rozhodl studovat matematiku?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "(Chvíli přemýšlí.) Chtěl jsem být dinosaurem. Ale to už mě asi opustilo. (Zasměje se.) No a potom... potom holičem. Líbila se mi představa, že bych měl moc nad tím, aby všichni muži ve městě chodili řádně upravení."
+    },
+    {
+        "character": "Marta",
+        "replica": "(Směje se.) To na tebe sedí, hřeben nosíš po kapsách pořád. Kdyby ses s ním dostatečněkrát denně neupravil, musela by podle tebe minimálně přestat platit Pythagorova věta a všechny trojúhelníky by se zhroutily do sebe..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Marto, nedělej si z toho legraci, víš, že jsem nemocný člověk a tohle je diagnostikovaná choroba."
+    },
+    {
+        "character": "Marta",
+        "replica": "Vždyť já vím, omlouvám se."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Tak já si otevřu holičství."
+    },
+    {
+        "character": "Marta",
+        "replica": "(Směje se) Tak jo."
+    },
+    {
+        "character": "Poisson",
+        "replica": "A myslíš si, že by ses za mě mohla u vás na radnici přimluvit? Abych ho mohl otevřít?"
+    },
+    {
+        "character": "Marta",
+        "replica": "To víš že jo... (Pořád se směje. Myslí si, že Poisson žertuje.)"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Tak děkuju."
+    },
+    {
+        "character": "Marta",
+        "replica": "(Lekne se.) Počkej, Karle Archibalde Poissone? Nemyslíš to vážně, ne?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Myslím to naprosto vážně. Bude ze mě holič."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "2. SCÉNA"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Doktor L´Hospital s dcerou Josefínou jdou po ránu do nemocnice."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Říkala jsi, že tenhle týden mi můžeš chodit vypomáhat naposledy?"
+    },
+    {
+        "character": "Josefína",
+        "replica": "Ano, tatínku. Příští týden už mi začíná škola."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Dobře, tedy. To bych si měl s tím hledáním pomocné ruky do lékárny pospíšit. (Starostlivě si mne čelo.)"
+    },
+    {
+        "character": "Josefína",
+        "replica": "A co máma?"
+    },
+    {
+        "character": "Doktor",
+        "replica": "Co je s mámou?"
+    },
+    {
+        "character": "Josefína",
+        "replica": "Nemůže ti chodit pomáhat ona? Vždyť ta má času spoustu."
+    },
+    {
+        "character": "Doktor",
+        "replica": "(pobaveně, sarkasticky, trochu naštvaně) Probůh, Josefíno, žertuješ. Tvá máma má přece práce nad hlavu s pořádáním těch jejích... dámských soaré. A také s šířením drbů po všech sousedech. Umíš si představit jakou to musí dát práci, aby celé město hned druhý den vědělo, že jsem včera půl hodiny hledal brýle, zatímco jsem je měl na nose?"
+    },
+    {
+        "character": "Josefína",
+        "replica": "Ale, třeba by to zvládla..."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Kdepak, ta je šťastná, že si vzala mě a o práci a peníze se nemusí starat. Já bych potřeboval někoho šikovného, kvalifikovanějšího. Někoho, kdo by zastal i práci sestřičky."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Tak to, tatínku, hodně štěstí. V tomhle našem maloměstě člověk na moc zdravotních sester nenarazí."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Já vím, já vím... Nějak to budu muset vyřešit. Nicméně, dnes je k nám do ordinace objednaný ten ... Ten tvůj..."
+    },
+    {
+        "character": "Josefína",
+        "replica": "(zvědavě, se zájmem) Kdo?"
+    },
+    {
+        "character": "Doktor",
+        "replica": "No ten.… archeolog."
+    },
+    {
+        "character": "Josefína",
+        "replica": "(zklamaně) Jo aha. To není žádnej můj, tatínku."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Ne? Já myslel, že o tebe má zájem. Minule se u tebe v lékárně dožadoval léků s neobyčejným zápalem..."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Zápalem plic, tatínku."
+    },
+    {
+        "character": "Doktor",
+        "replica": "To ano, ten jsem mu diagnostikoval, to nic neobyčejného nebylo. Za to ale to, jak se na tebe díval..."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Já o něj ale zájem nemám."
+    },
+    {
+        "character": "Doktor",
+        "replica": "A proč ne, děvče? Vždyť je to takový chytrý, hodný hoch..."
+    },
+    {
+        "character": "Josefína",
+        "replica": "To on je, to jó. Ale mně se líbí někdo jiný."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Ty si taky nedáš říct, holka..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Na ulici míjejí Erwina Schrödingera."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Á, doktor L´Hospital. Dobrý večer."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Dobré ráno, Erwine. Je teprve ráno..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Zítra též bude ráno."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Jistě, to máte pravdu... Výjimečně. Vzal jste si již dnešní léky?"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: (Velmi zblízka si prohlídne Josefínu.) Krásné děvče, doktore. Skoro tak krásné jako to moje..."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Máte novou známost? To mě těší. Vzhledem k vašemu zdraví i trochu znepokojuje, ale hlavně těší..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Mám. A je to opravdu kočka, pane. Překypující krásou, skvostně nádherná."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Kočka, říkáte..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Ano. Taková, že když vejde do místnosti, nábytek se začne chovat slušněji."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Tak to ji rád někdy uvidím... Mám v ordinaci občas trochu neposlušný nábytek, tak to byste mi ji někdy mohl přivést ukázat."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Že, pane L´Hospitale, já si minule říkal, že to křeslo, na které jste mě usadil, je docela přidrzlé. To pak člověk neposedí a jak se to pod ním vlní, přemejšlí pak o vlnách úplně jinak a odhalí občas i základy vesmíru..."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Jistě. Nerad vás přerušuji, ale spěchám do ordinace, mám objednaného pacienta. Ale přijďte někdy v blízké době na vyšetření, možná bychom vám mohli zvýšit léky."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Hm... Jo. Dobře."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Tak na shledanou."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Hezké odpoledne, doktore. A dobrou noc, mladá slečno."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger odchází pryč. Josefína se za ním lehce pobaveně se zdviženým obočím ohlíží."
+    },
+    {
+        "character": "Doktor",
+        "replica": "(směje se) No jo, starej Erwin. Tak pojď."
+    },
+    {
+        "character": "Doktor",
+        "replica": "A hele. Vypadá to, že ti hoch už přešlapuje před lékárnou..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Josefína vzdychne."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "(nervózně, s nesmělým úsměvem) Ahoj, Josefíno. Dobrý den, doktore L´Hospitale."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Dobrý den, omlouváme se za zpoždění. Jen si ještě rychle připravím ordinaci a za chvíli vás přijmu. Tak si chvilku, děti, povídejte. Josefína vás zatím vezme dovnitř do lékárny."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Doktor mrkne na Josefínu a odchází do ordinace."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Ahoj. Tak pojď."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Oba vejdou do lékárny. Jen postávají a vládne trapné ticho. Vyhýbají se pohledem, a když se očima setkají, tak se zdvořile usmějí."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Tak, jak jde... archeologie?"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Jo, jo, jde moc dobře. Vidíš, já vlastně... (začne hledat něco po kapsách) ... jsem ti něco přinesl. Tady."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Borůvka dá Josefíně do ruky něco malého."
+    },
+    {
+        "character": "Josefína",
+        "replica": "(rozpačitě) Jé, to jsi nemusel. (Prohlíží si věc.) A cože to je?"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "To je kostra. Malinká. Víš, já jsem teď zrovna nedávno přišel na to, jak hledat takovýhle minimální kostřičky..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Z ordinace vykoukne doktor L´Hospital."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Pane Borůvko, tak můžete!"
+    },
+    {
+        "character": "Josefína",
+        "replica": "Ahá. Tak děkuju."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Borůvka kývne a jde za doktorem do ordinace."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Josefína sedí v lékárně, něco píše. Do lékárny vpluje její matka Eva L´Hospitalová, v rukou nese talíř s koláčem."
+    },
+    {
+        "character": "Eva",
+        "replica": "Ahoj, zlato. Nehrb se za tím stolem, prosím tě."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Mami, co tu děláš?"
+    },
+    {
+        "character": "Eva",
+        "replica": "Tvůj tatínek si doma zapomněl koláč, co měl mít jako dezert k obědu. A to jsem se s ním tak dělala. Borůvkový, ten má nejradši."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Aha. Tak ho tu můžeš nechat, já mu ho předám. Teď tam má pacienta."
+    },
+    {
+        "character": "Eva",
+        "replica": "To nevadí, já mu ho tam donesu."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Mami, to..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Eva bez klepání vplouvá do ordinace, hned ve dveřích mluví."
+    },
+    {
+        "character": "Eva",
+        "replica": "Zlato, nesu ti koláč. Zapomněl sis ho doma, to by byla škoda, víš. Jé, dobrý den, pane Borůvko. (Položí koláč na stůl.)"
+    },
+    {
+        "character": "Doktor",
+        "replica": "Evičko, prosím tě, já tady ordinuju... Kolikrát jsem ti říkal, ať mi sem ty věci nenosíš nebo ať je necháš venku v lékárně. Anebo, proboha, aspoň klepej!"
+    },
+    {
+        "character": "Eva",
+        "replica": "Já vím, já vím. Ale vždyť, co je na tom, já tady aspoň ráda pozdravím pana Borůvku. A není to vtipné? Pane Borůvko, já manželovi zrovna nesu borůvkový koláč... To je tady teď úplně přeborůvkováno, že? (Velmi pobavený smích.)"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "(zdvořile) Ano, velmi vtipné."
+    },
+    {
+        "character": "Eva",
+        "replica": "A pane, Borůvko, když vás tady už takhle vidím, tak se musím zeptat... Četla jsem teď v novinách, že prý jste učinil nějaký, jak to říct... archeologický objev. Moc tomu nerozumím, ale zaujalo mě, že vám prý již další dva konkurenti šlapou na paty. A prý že jeden z nich, Jarník se myslím jmenoval, objevil i něco mnohem hustějšího než vy... Nebojíte se, že vám ukradnou vaši... ehm, archeologickou slávu?"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Ehm... já, totiž... jak bych to vysvětlil. Jarník neobjevil nic hustějšího než já, pouze hledal v hustějších nalezištích. Kruskal si zase vybíral naleziště celkem řídká. Já se specializuji zejména na ta značně rozsáhlá."
+    },
+    {
+        "character": "Eva",
+        "replica": "Aha, takže se nebojíte, že..."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Evo, dost. To už stačilo. Potřebuji provést vyšetření."
+    },
+    {
+        "character": "Eva",
+        "replica": "Dobře, dobře, vždyť já už jdu. Tak na shledanou, pane Borůvko. Zatím, drahý."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Eva odejde z ordinace."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Prosím vás, omluvte moji ženu. Ona je hodně... svá."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Ne, to je v pořádku."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Nedáte si koláč? (Zvedne talíř s koláčem.)"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Ne, asi ne... Děkuji."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Asi dobře děláte."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Otočí talíř a vysype koláč do koše."
+    },
+    {
+        "character": "Doktor",
+        "replica": "Tak, kde jsme to byli?"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Josefína sedí v lékárně. Do lékárny přijde její teta Marta Poissonová."
+    },
+    {
+        "character": "Marta",
+        "replica": "Ahoj, Josefínko."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Ahoj, teta."
+    },
+    {
+        "character": "Marta",
+        "replica": "Prosím tě, nevíš, kde je tvoje máti? Potřebuju s ní něco probrat. Byla jsem u vás doma, ale vypadalo to, že tam není."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Jojo, ona je teď tady v ordinaci. Za chvíli přijde, jen co ji táta vyžene."
+    },
+    {
+        "character": "Marta",
+        "replica": "No, tak dobré, to se hodí. A jak se jinak máš, Josefínko?"
+    },
+    {
+        "character": "Josefína",
+        "replica": "Ale jó, mám se dobře, teta..."
+    },
+    {
+        "character": "Marta",
+        "replica": "A co, už je na obzoru nějaký ten mládenec? Máš někoho vyhlídnutého?"
+    },
+    {
+        "character": "Josefína",
+        "replica": "(Nadechne se k odpovědi.) No... Někdo by tu byl, ale..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Do místnosti vpluje Eva."
+    },
+    {
+        "character": "Eva",
+        "replica": "Má, má, sestřičko. Vyhlídnutého, to jo... Ale že by pro to něco dělala... Já jí říkám pořád. Hezká je, chytrá je, jen se vůbec neumí prodat."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Ale, mami, prosím tě, to vůbec není tak jednoduchý."
+    },
+    {
+        "character": "Eva",
+        "replica": "Ale je, zlato, právě že je to naprosto jednoduchý. Stačí se jen hezky narovnat, vystrčit prsa, nahodit úsměv... No a hned by to šlo."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Josefína si povzdychne a zakroutí očima."
+    },
+    {
+        "character": "Marta",
+        "replica": "No a kdo to je? Kdo se ti líbí?"
+    },
+    {
+        "character": "Eva",
+        "replica": "Max. Ten dřevorubec."
+    },
+    {
+        "character": "Marta",
+        "replica": "Á, tak to chápu. (Potutelně se usmívá.) Ten je pohledný. Ale slyšela jsem, že je to docela proutník..."
+    },
+    {
+        "character": "Eva",
+        "replica": "To víš, tak tělo na to má...  Ale Josefína, kdyby ho okouzlila, tak já myslím, že by jí určitě věrný být dokázal."
+    },
+    {
+        "character": "Marta",
+        "replica": "(směrem k Josefíně) No, já bych si být tebou, na něj dávala pozor."
+    },
+    {
+        "character": "Eva",
+        "replica": "Ale prosím tebe... Počkej a co tu vlastně děláš, sestři? Shánělas mě?"
+    },
+    {
+        "character": "Marta",
+        "replica": "Jojo. Prosím tě, potřebuju s něčím pomoct. Karel už se asi definitivně zbláznil..."
+    },
+    {
+        "character": "Eva",
+        "replica": "Tak to mě zajímá. Tak pojď, probereme to u mě doma. Tak zatím, zlato!"
+    },
+    {
+        "character": "Marta",
+        "replica": "Ahoj, Josefínko."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Měj se, teta!"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Eva a Marta jdou ke dveřím lékárny, v nich se Eva zastaví."
+    },
+    {
+        "character": "Eva",
+        "replica": "Počkej. Koukej, támhle zrovna jde!"
+    },
+    {
+        "character": "Marta",
+        "replica": "Kdo? Karel?"
+    },
+    {
+        "character": "Eva",
+        "replica": "Nené... On! Max! (Ukazuje do dálky.)"
+    },
+    {
+        "character": "Josefína",
+        "replica": "(zbystří) Opravdu? Kde?"
+    },
+    {
+        "character": "Eva",
+        "replica": "Támhle."
+    },
+    {
+        "character": "Marta",
+        "replica": "Ale vypadá, že tam má nějaký doprovod..."
+    },
+    {
+        "character": "Eva",
+        "replica": "Dívčí doprovod."
+    },
+    {
+        "character": "Josefína",
+        "replica": "(vyleká se) Vážně?"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Josefína se běží podívat ke dveřím."
+    },
+    {
+        "character": "Josefína",
+        "replica": "No jó, máte pravdu. (Posmutní.)"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Marta Josefínu soucitně hladí po zádech. Eva začne na Maxe s dívkou velmi vehementně mávat."
+    },
+    {
+        "character": "Eva",
+        "replica": "Haló! Pane Steinere! Maxi!"
+    },
+    {
+        "character": "Josefína",
+        "replica": "(lekne se) Mami, proboha, co to děláš! (Stahuje matce ruce dolů, ta se brání.)"
+    },
+    {
+        "character": "Eva",
+        "replica": "Co by, mávám na ně, ať jdou sem. Tu slečnu si musíme omrknout..."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Ne mami, to jsi neměla."
+    },
+    {
+        "character": "Eva",
+        "replica": "Ale, měla, holčičko. Šup, narovnej se a trochu prsa ukaž."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Mami! Já chci, aby mě měl kdyžtak prostě rád takovou, jaká jsem... Přirozeně."
+    },
+    {
+        "character": "Eva",
+        "replica": "No dobře... Pozor, už jsou skoro tady."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Na scénu přijde Max Steiner s jeho sestrou Elizabetou."
+    },
+    {
+        "character": "Eva",
+        "replica": "No dobrý den, pane Steinere!"
+    },
+    {
+        "character": "Max",
+        "replica": "Dobrej, paní L‘Hospitalová. Paní Poissonová. (Kývne na Martu na pozdrav.) Ahoj, Josefíno. (Řekne to trochu flirtovně.)"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Josefína ho nesměle pozdraví, zamilovaně se usmívá."
+    },
+    {
+        "character": "Eva",
+        "replica": "Máme to dneska hezký den, že... A co je to za dámu, jestli se mohu zeptat? Mám takový pocit, že znám v tomto městě všechny, ale vás jsem tu ještě neviděla, madam..."
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "(drze, kousavě, s úsměvem) Myslím si, že ‚slečno‘ jste chtěla říct."
+    },
+    {
+        "character": "Eva",
+        "replica": "No... Jak koukám, ‚slečinko‘ by se možná hodilo víc... To jste si mohl vybrat líp, pane Steinere!"
+    },
+    {
+        "character": "Max",
+        "replica": "(se smíchem) Nemohl, nemohl... Víte, sestru si člověk vybírá těžko."
+    },
+    {
+        "character": "Eva",
+        "replica": "Ale ach tak! To je vaše sestra! Josefíno, to je jeho sestra!"
+    },
+    {
+        "character": "Josefína",
+        "replica": "Ano, já to slyšela, maminko..."
+    },
+    {
+        "character": "Eva",
+        "replica": "Tak to se nám ulevilo. Tedy, že máme radost. Tedy..."
+    },
+    {
+        "character": "Max",
+        "replica": "Dovolte mi sestru představit. Jmenuje se Elizabeta, žije s rodiči ve velkoměstě. Přijela mě teď po dlouhé době navštívit."
+    },
+    {
+        "character": "Eva",
+        "replica": "(nabízí Elizabetě ruku) Já jsem Eva L‘Hospitalová. Těší mě, Elizabeto."
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "Upřímně si nejsem jistá, jestli mě také, když jste mě chtěla nazvat slečinkou. Ale tak, ať jsme zdvořilí, že ano..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Eva zvedne obočí a zatváří se na Elizabetu."
+    },
+    {
+        "character": "Eva",
+        "replica": "Toto je moje sestra Marta Poissonová. A toto má dcera Josefína."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Potřesou si spolu rukama."
+    },
+    {
+        "character": "Eva",
+        "replica": "A teď mě napadá, vy budete s Josefínou tak podobně staré! Co kdybyste spolu někdy někam zašly? Josefína by vám to tu jistě ráda ukázala, že? A bratra byste mohla vzít také s sebou..."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Mami, prosím tě, nech toho..."
+    },
+    {
+        "character": "Eva",
+        "replica": "Čeho, prosím tě, já ti jen pomáhám. A narovnej se! (Pak obrátí pozornost na Maxe.)"
+    },
+    {
+        "character": "Eva",
+        "replica": "Vám to ale dneska sluší, pane Steinere. Jako vždy tedy. (Vsune se blíž k Maxovi a vystrčí tak Elizabetu blíž k Josefíně.)"
+    },
+    {
+        "character": "Max",
+        "replica": "Děkuju, paní L‘Hospitalová, vám samozřejmě také. Skoro byste mohla být Josefínina sestra."
+    },
+    {
+        "character": "Eva",
+        "replica": "I vy lichotníku... A říkejte mi, prosím, Evo. Nebo klidně Evičko, zda chcete."
+    },
+    {
+        "character": "Max",
+        "replica": "Dobře, Evo. Teda, Evičko. (Směje se pro sebe.)"
+    },
+    {
+        "character": "Eva",
+        "replica": "Měl byste se u nás někdy zastavit na čaj... Josefína umí báječný čaj."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Max s Evou si dál povídají, Marta se k nim přidá, všechno už ale probíhá pantomimicky. Pomyslná kamera se přesouvá na Josefínu s Elizabetou."
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "Tvoje máti je velmi... specifická. Můj bratr má nápadnic hodně, ale hádala bych, že žádná postarší dáma se ho ještě nesnažila ulovit na to, aby jí říkal ‚Evičko‘."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Bože, já vím. (Sklopí oči.) Za mámu se omlouvám. Ona to myslí dobře..."
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "(spiklenecky) Ona tě chce bratrovi dohodit, že?"
+    },
+    {
+        "character": "Josefína",
+        "replica": "(Poleká se, trochu se zastydí.) Jo, to se asi snaží... Ale pšššt. (Dá si prst před ústa.)"
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "Jasný, neboj. A chápu tě. Když se ti rodina moc montuje do života, umí to být peklo..."
+    },
+    {
+        "character": "Josefína",
+        "replica": "No to mi povídej... Ty to taky znáš?"
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "Jo. Můj bratr je zas příliš moc ochranitelskej. On si randil kde s kým a mě nenechá se pomalu na nějakýho chlapa ani usmát."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Opravdu?"
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "Hm, pořád ve mně vidí malou holku. Nějak nepochopil, že za tu dobu, co s námi nebydlí, jsem dospěla."
+    },
+    {
+        "character": "Josefína",
+        "replica": "Já si říkám, že máma možná neměla tak špatný nápad s tím, že bysme měly spolu my dvě někam zajít. Nechtěla bys?"
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "A víš, že moc ráda?"
+    },
+    {
+        "character": "Josefína",
+        "replica": "Tak jo! Zítra nemohu, tak co pozítří odpoledne? Vzala bych tě na jednu pěknou procházku."
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "Tak platí."
+    },
+    {
+        "character": "Max",
+        "replica": "Tak my už asi se sestrou půjdeme, že? (Obrátí se na Elizabetu.) Mějte se pěkně."
+    },
+    {
+        "character": "Marta",
+        "replica": "Vy také, pane."
+    },
+    {
+        "character": "Eva",
+        "replica": "Ale to je škoda, že už odcházíte! Tak na viděnou."
+    },
+    {
+        "character": "Elizabeta",
+        "replica": "(Směrem k Josefíně.) Tak ahoj, těším se. (Přátelsky Josefíně stiskne rameno.)"
+    },
+    {
+        "character": "Josefína",
+        "replica": "Já taky. Ahoj, Maxi."
+    },
+    {
+        "character": "Max",
+        "replica": "Ahoj."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Max s Elizabetou odcházejí ze scény pryč."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "3. SCÉNA"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Nacházíme se v Poissonově holičství U zlatého řezu. Je zde Poisson a Schrödinger jako zákazník. Jsou zde dvě křesla, vzadu na zdi je tabule a po pravé straně scény je zrcadlo."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Tak jaký střih ti uděláme, Erwine?"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Karlíku, já vlastně nevím. Tenhle účes, co mám, si mě nějak oblíbil."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Kamaráde, to, co máš na hlavě, má tak vysokou míru entropie, že se tomu nedá říkat účes."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: No to jsi mi říkal, a proto jsem taky přišel... (Vezme si do ruky pramen vlasů, vytáhne ho nahoru, zakloní hlavu a začne si ho prohlížet.)"
+    },
+    {
+        "character": "Poisson",
+        "replica": "To je dobře. Navrhuji entropii snížit, odstranit rušivé lokální extrémy a převést celý útvar na cosi hladšího."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: (divně) No dobře..."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson provede svůj holičský rituál. Zacvaká nůžkami, poskočí si a pročísne si vlasy."
+    },
+    {
+        "character": "Poisson",
+        "replica": "(Mne si ruce.) Tak se do toho pusťme."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson začne stříhat."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Řeknu ti, docela mám pocit, jako že mi po kůži leze strach..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Strach z čeho?"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: No asi z tý změny. (Ukáže si na hlavu.) Úplně jsem s ní nepočítal..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Tak počkej. (Zastaví stříhání) Nepočítat se změnou by bylo velmi nemoudré. Změna je... (Čeká, že to Schrödinger dořekne, ten se na něj tázavě podívá.)"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson přejde k tabuli, kterou má v holičství a napíše na ni velkými písmeny ´ZMĚNA = ´."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Život?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "No, to taky. Ale především, změna je derivace."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson dopíše na tabuli ´ZMĚNA = DERIVACE´."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Takže kamaráde, nepočítat se změnami, to je jako kdybys nepočítal s derivacemi. A to bys toho v životě moc nespočítal."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: To vypadá rozumně. Ne vždy všechno, co tak vypadá, takový musí bejt... Ale řeknu ti, docela mě ta tvoje tabule uklidnila."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Tak to jsem rád. Tak mě teď, prosím, nech trochu tě zderivovat. (Pokračuje ve stříhání.)"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Zhasne se."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger je již zderivován, má na hlavě jiný účes. Poisson účes dokončuje."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Poslední úpravy a bude to... Jak myslíš, že vypadáš?"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Karlíku. Dokud mě nenecháš se na sebe podívat, vypadám katastrofálně i krásně zároveň."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Dobře. (Dokončí poslední úpravu.) Tak. Už můžeš. Tady máš zrcadlo. (Pokyne k zrcadlu.)"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger se zvedne a vydá se k zrcadlu. Na první pohled se sebe viditelně lekne a trochu ustoupí. Poté se na sebe podezřívavě zahledí, evidentně se sobě zalíbí a začne se před zrcadlem trochu nakrucovat a usmívat."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Do holičství mezitím vchází Borůvka."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Dobrý den."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Á dobrý den. Co si přejete?"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Zaslechl jsem, že je tu prý nově otevřeno holičství... No a, říkal jsem si, že se to docela hodí. Víte já, potřeboval bych něco... nějak ... se sebou."
+    },
+    {
+        "character": "Poisson",
+        "replica": "No ano, to jste tu správně. Pojďte, posaďte se. (Pokyne směrem k druhé židli.)"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Borůvka se na židli usadí."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Karlíku, řeknu ti, ten muž v tom zrcadle je opravdu fešák."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson se spokojeně usmívá."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Vypadáte velmi dobře, pane."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Děkuji, děkuji, taky mám ten pocit. Myslím, že ta moje z toho bude ohromená. Ohromně. Jako hrom."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Jaká tvoje? Ty někoho máš, Erwine?"
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: No ano. A je to fakt kočka, víš. Myslím, že bude nadšená."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Tak to jsem rád."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: A co vy, pane Borůvko? Nechystáte se také někoho ohromovat? Jestli ano, tak jste tu na správném místě, chlapče."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "No, abych řekl pravdu... Vlastně... Vlastně ano. Teda vlastně né... Ono, ono by to bylo stejnak beznadějný."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Takže ano i ne? Na to bych se podíval..."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Nó..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Co vás trápí, pane Borůvko? Má informovanost je zde přímo úměrná vaší spokojenosti s výsledkem. Jestli mám zvolit správný typ účesu, potřebuju znát podrobnosti o jeho účelu."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Víte... Líbí se mi jedna žena. Tedy, slečna. Ona je nádherná."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: To ta moje taky!"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Ale nejen tím, jak vypadá. Má v sobě něco, vedle čeho má člověk hned chuť být o trochu lepší. Je milá a hodná a vůbec... Je prostě miliónová."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Aha. Pak je věc jasná. Vy nepotřebujete účes s důrazem na povrchový efekt maximalizující nápadnost. Hodil by se spíše takový, který bude připomínat funkci hladkou, spojitou a po celé délce dobře definovanou. Zkrátka účes, který bude vypovídat o slušnosti a pevném charakteru."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Tím si právě nejsem tak úplně jistý. Je v tom jistá potíž..."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Jaká potíž?"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Obávám se, že slečně se líbí spíš docela jiný typ. Takoví ti uhlazení hezounci, co se v zrcadle obdivují dřív, než do něj vůbec pohlédnou."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Vážně?"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "No ano. Myslím, že je zamilovaná do toho... dřevorubce. Víte ale, s tím se já vůbec nemám, jak srovnávat. On je ve všem jednička. Je hezký, má svaly a umí se na holky podívat tak, že se jim hned podlamují kolena."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Schrödinger: Jo, ten jo! Ale ta moje kočka, ta má oči stejně jenom pro mě."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Jistě, Erwine."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "No zkrátka si říkám, že se asi nemá cenu ani snažit. Vždyť já jsem proti němu hrozná nula! Kdykoli se ocitnu vedle ní, mívám pocit, že celý okolní svět je tak nějak v mlze a ... no a skoro nic ze sebe nevysoukám. Já proti němu zkrátka nemám šanci."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Hm, je to zapeklitá úloha."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Holt jsem uvízlý v milostném trojúhelníku. Je to hrozně ubíjející. A moc se omlouvám, že vás tím takhle zatěžuji."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Tak to počkejte, hochu, pozor! Něco tu nehraje. Z toho, co jste mi řekl, by jasně vyplývalo, že v žádném milostném trojúhelníku rozhodně být nemůžete!"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Proč myslíte?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Jednoduše. Nesplňovali byste trojúhelníkovou nerovnost. Dovolte, abych vám to nakreslil."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson přejde k tabuli. Nakreslí jednu krátkou stranu trojúhelníka."
+    },
+    {
+        "character": "Poisson",
+        "replica": "O panu dřevorubci tvrdíte, že je jednička. (Dopíše ke straně jedničku.) A o té vaší slečně jste řekl, že je miliónová, nemám pravdu?"
+    },
+    {
+        "character": "Borůvka",
+        "replica": "No, ano."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson přikreslí dlouhou stranu trojúhelníka a napíše k ní milión."
+    },
+    {
+        "character": "Poisson",
+        "replica": "Předpokládejme, že jste v milostném trojúhelníku. Pak ovšem musí být splněna trojúhelníková nerovnost, tedy jedna plus vy musí být větší než milión. Tedy z toho plyne, že vy jste též miliónový. (Poisson přikreslí třetí stranu trojúhelníka a napíše k ní milión.) Takže, žádné hroucení se, šanci máte, a to sakra velkou."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Ale když... Když já se opravdu cejtím jako nula."
+    },
+    {
+        "character": "Poisson",
+        "replica": "No dobře, tak se na to podívejme ještě jinak. Předpokládejme nyní, že jste opravdu nula. Pokud chceme uvažovat něco jako trojúhelník s nulovou délkou strany, musíme se na to koukat jaksi... komplexněji. Překresleme to tedy do Gaussovy roviny. Vy jste nula. On je jednička. Pak to ale znamená, že ona musí být ryze imaginární. (Doplní poslední věc na tabuli.) Takže, hochu, jestli jste si tu holku nevymyslel, tak prostě přijměte fakt, že jste miliónový, a že u ní šanci prostě máte."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "No... Proti tomu se snad nedá nic namítat. (Ukáže na tabuli.)"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Přesně tak. Čísla mluví za vše."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Takže vážně myslíte, že bych to u ní měl zkusit? Někam ji pozvat?"
+    },
+    {
+        "character": "Poisson",
+        "replica": "Rozhodně. A rozhodl jsem se, že co se účesu týče, bude nejlepší zůstat u původního plánu, hladkého, spojitého... Obávám se, že kdybych vás ostříhal proti vaší přirozenosti, vedlo by to k nestabilním výsledkům."
+    },
+    {
+        "character": "Borůvka",
+        "replica": "Dobře, děkuji. A myslím to opravdu upřímně, děkuji, pane Poissone. Moc jste mi pomohl."
+    },
+    {
+        "character": "Poisson",
+        "replica": "To ne já, to čísla."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Poisson provede svůj holičský rituál. Zacvaká nůžkami, poskočí si a pročísne si vlasy."
+    },
+    {
+        "character": "Vypravěč",
+        "replica": "Zhasne se."
+    }
+]
